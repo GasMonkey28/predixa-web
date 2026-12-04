@@ -131,6 +131,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </>
         )}
         {gaId && <GAPageView />}
+        {/* Cloudflare Web Analytics (visit counts for the Predixa ops dashboard; no cookies). Site "predixaweb.com". */}
+        <Script
+          strategy="afterInteractive"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "62b4eb7841ed4b5b9c12dcb7e5c750fc", "spa": true}'
+        />
         <StructuredData />
         <ThemeProvider>
           <ClientLayout>
